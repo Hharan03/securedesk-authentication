@@ -11,11 +11,13 @@ Add screenshots of your **running application** to the `screenshots/` folder in 
 
 | Login | Register |
 |:---:|:---:|
-| ![SecureDesk Login](screenshots/login.png) | ![SecureDesk Register](screenshots/register.png) |
+| ![SecureDesk Login](screenshots/login.png) |
+![SecureDesk Register](screenshots/register.png) |
 
 | Dashboard | Profile |
 |:---:|:---:|
-| ![SecureDesk Dashboard](screenshots/dashboard.png) | ![SecureDesk Profile](screenshots/profile.png) |
+| ![SecureDesk Dashboard](screenshots/dashboard.png) |
+![SecureDesk Profile](screenshots/profile.png) |
 
 **Screenshot checklist**
 - Capture the real application in your browser (not code or DevTools).
