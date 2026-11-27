@@ -9,9 +9,9 @@ A clean, responsive full-stack authentication application built to practise and 
 
 Add screenshots of your **running application** to the `screenshots/` folder in the project root. Once you add the files with the exact names below, GitHub will display them here.
 
- | Login |
- ![SecureDesk Login](screenshots/login.png) 
-Register
+| Login | Register |
+|:---:|:---:|
+|![SecureDesk Login](screenshots/login.png) |
 ![SecureDesk Register](screenshots/register.png) |
 
 | Dashboard | Profile |
